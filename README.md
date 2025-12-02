@@ -1,5 +1,5 @@
 # Base de Conhecimento Bíblico
-
+![alt text](image.png)
 Este projeto é uma **Base de Conhecimento Bíblico**, uma aplicação web de front-end simples e interativa. Ele exibe informações sobre diversos personagens da Bíblia em um formato de cards, carregando os dados dinamicamente a partir de um arquivo JSON. A interface inclui uma funcionalidade de busca em tempo real que permite aos usuários filtrar e encontrar personagens facilmente pelo nome, oferecendo uma forma rápida e visual de explorar figuras bíblicas.
 
 ## 🚀 Funcionalidades
