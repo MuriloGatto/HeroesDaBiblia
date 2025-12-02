@@ -1,0 +1,552 @@
+[
+  {
+    "nome": "Heróes da Biblia",
+    "descricao": "Os heróis da Bíblia incluem personagens como Moisés, Davi, Sansão, Ester e Daniel, cujas histórias são marcadas pela fé, coragem e obediência a Deus. Outros heróis notáveis são Noé, José, Rute, Paulo, Pedro e Jesus, que demonstram o legado de vida exemplar e superação de desafios. Embora muitos sejam imperfeitos, eles são lembrados por sua fé e por serem modelos de inspiração.",
+    "link": "https://www.google.com/search?q=herois+da+biblia",
+    "imagem": "images/herois.jpg",
+    "nascimento": null,
+    "morte": null,
+    "vida": null
+  },
+  {
+    "nome": "Jesus",
+    "descricao": "Jesus é a figura central do cristianismo e uma figura histórica importante do judaísmo no século I. Para os cristãos, ele é considerado o Filho de Deus, o Messias e Salvador, cujos ensinamentos sobre a salvação, o Reino de Deus e a vida eterna são a base de sua fé. Historicamente, é visto como um profeta, pregador e líder religioso judeu da Galileia que foi crucificado em Jerusalém.",
+    "link": "https://www.google.com/search?q=jesus",
+    "imagem": "images/jesus.jpg",
+    "nascimento": "c. 4 a.C.",
+    "morte": "c. 30/33 d.C.",
+    "vida": "Aprox. 33 anos"
+  },
+  {
+    "nome": "Moisés",
+    "descricao": "Moisés foi um profeta e legislador hebreu, uma figura central nas religiões abraâmicas, conhecido por liderar o povo de Israel para fora da escravidão no Egito e por receber os Dez Mandamentos de Deus. Sua história é detalhada nos livros do Pentateuco (Gênesis, Êxodo, Levítico, Números e Deuteronômio) da Bíblia, e ele é tradicionalmente considerado o autor desses textos.",
+    "link": "https://www.google.com/search?q=moisés",
+    "imagem": "images/moises.jpg",
+    "nascimento": "c. 1391 a.C.",
+    "morte": "c. 1271 a.C.",
+    "vida": "120 anos"
+  },
+  {
+    "nome": "Daniel",
+    "descricao": "Daniel foi um profeta judeu levado como prisioneiro para a Babilônia, onde se destacou por sua sabedoria, fidelidade a Deus e habilidade em interpretar sonhos e visões. Sua história inclui eventos como a interpretação dos sonhos do rei Nabucodonosor, sua experiência na fornalha ardente (junto com Sadraque, Mesaque e Abednego) e o episódio na cova dos leões. O livro bíblico que leva seu nome é considerado uma das principais obras proféticas do Antigo Testamento.",
+    "link": "https://www.google.com/search?q=Daniel+na+biblia",
+    "imagem": "images/daniel.jpg",
+    "nascimento": "c. 620 a.C.",
+    "morte": "c. 530 a.C.",
+    "vida": "Aprox. 90 anos"
+  },
+  {
+    "nome": "Davi",
+    "descricao": "Davi, uma figura central da Bíblia, foi o segundo rei de Israel, conhecido por sua fé, coragem e por ter derrotado o gigante Golias quando era jovem. Ele é descrito como um \"homem segundo o coração de Deus\" e foi o ancestral de Jesus Cristo, embora sua vida tenha sido marcada por vitórias e falhas, incluindo seu arrependimento após cometer adultério com Bate-Seba e a conspiração para matar Urias. A maior parte de sua história é contada nos livros de Samuel, Reis e Crônicas no Antigo Testamento.",
+    "link": "https://www.google.com/search?q=davi+na+biblia",
+    "imagem": "images/davi.jpg",
+    "nascimento": "c. 1040 a.C.",
+    "morte": "c. 970 a.C.",
+    "vida": "70 anos"
+  },
+  {
+    "nome": "Ester",
+    "descricao": "Rainha judia da Pérsia que, com grande coragem e fé, arriscou sua vida para interceder junto ao rei Assuero e salvar seu povo de um plano de extermínio. Sua história é um exemplo de como uma pessoa pode ser usada por Deus em uma posição de influência para realizar grandes feitos.",
+    "link": "https://www.google.com/search?q=rainha+ester+na+biblia",
+    "imagem": "images/ester.jpg",
+    "nascimento": "Viveu no século 5 a.C.",
+    "morte": "Datas desconhecidas",
+    "vida": "Não registrado"
+  },
+  {
+    "nome": "Sansão",
+    "descricao": "Juiz de Israel dotado de força sobre-humana, concedida por Deus como parte de seu voto nazireu. Ele usou sua força para lutar contra os filisteus, os opressores de Israel. Apesar de suas falhas pessoais, sua vida culminou em um ato final de sacrifício que libertou seu povo.",
+    "link": "https://www.google.com/search?q=sansão+na+biblia",
+    "imagem": "images/sansao.jpg",
+    "nascimento": "Viveu no século 12 a.C.",
+    "morte": "Datas desconhecidas",
+    "vida": "Não registrado"
+  },
+  {
+    "nome": "Noé",
+    "descricao": "Homem justo e íntegro que, por sua obediência a Deus, foi instruído a construir uma arca para salvar sua família e um par de cada animal de um dilúvio que cobriu a Terra. A história de Noé simboliza a renovação da humanidade e a aliança de Deus com a criação.",
+    "link": "https://www.google.com/search?q=noé+na+biblia",
+    "imagem": "images/noe.jpg",
+    "nascimento": "c. 2948 a.C.",
+    "morte": "c. 1998 a.C.",
+    "vida": "950 anos"
+  },
+  {
+    "nome": "José",
+    "descricao": "Filho de Jacó, vendido como escravo por seus irmãos. No Egito, sua habilidade de interpretar sonhos o levou de prisioneiro a governador. Ele salvou o Egito e sua própria família da fome, demonstrando perdão e a soberania de Deus em meio às adversidades.",
+    "link": "https://www.google.com/search?q=josé+do+egito+na+biblia",
+    "imagem": "images/jose.jpg",
+    "nascimento": "c. 1745 a.C.",
+    "morte": "c. 1635 a.C.",
+    "vida": "110 anos"
+  },
+  {
+    "nome": "Rute",
+    "descricao": "Mulher moabita que demonstrou lealdade exemplar à sua sogra, Noemi, após a morte de seu marido. Sua fé e bondade a levaram a se casar com Boaz, tornando-se bisavó do rei Davi e parte da linhagem de Jesus. Sua história é um testemunho de fidelidade e redenção.",
+    "link": "https://www.google.com/search?q=rute+na+biblia",
+    "imagem": "images/rute.jpg",
+    "nascimento": "Viveu no século 11 a.C.",
+    "morte": "Datas desconhecidas",
+    "vida": "Não registrado"
+  },
+  {
+    "nome": "Paulo",
+    "descricao": "Originalmente um perseguidor de cristãos chamado Saulo, teve uma conversão dramática a caminho de Damasco. Tornou-se o apóstolo Paulo, um dos missionários mais influentes do cristianismo, autor de várias epístolas do Novo Testamento e fundamental na expansão da fé cristã.",
+    "link": "https://www.google.com/search?q=apostolo+paulo+na+biblia",
+    "imagem": "images/paulo.jpg",
+    "nascimento": "c. 5 d.C.",
+    "morte": "c. 67 d.C.",
+    "vida": "Aprox. 62 anos"
+  },
+  {
+    "nome": "Pedro",
+    "descricao": "Um dos doze apóstolos de Jesus e uma figura central na igreja primitiva. Originalmente um pescador chamado Simão, Pedro foi um líder ousado, conhecido por sua fé fervorosa, embora também por suas falhas, como negar Jesus. Ele pregou o primeiro sermão cristão no Pentecostes. A tradição afirma que ele foi martirizado em Roma, crucificado de cabeça para baixo a seu próprio pedido, por não se considerar digno de morrer da mesma forma que Cristo.",
+    "link": "https://www.google.com/search?q=apostolo+pedro+na+biblia",
+    "imagem": "images/pedro.jpg",
+    "nascimento": "c. 1 a.C.",
+    "morte": "c. 64 d.C.",
+    "vida": "Aprox. 65 anos"
+  },
+  {
+    "nome": "Gideão",
+    "descricao": "Juiz de Israel chamado por Deus para libertar seu povo da opressão dos midianitas. Embora inicialmente hesitante, Gideão confiou em Deus e liderou um exército de apenas 300 homens para uma vitória milagrosa, provando que a força vem de Deus, e não dos números.",
+    "link": "https://www.google.com/search?q=gideão+na+biblia",
+    "imagem": "images/gideao.jpg",
+    "nascimento": "Viveu no século 12 a.C.",
+    "morte": "Datas desconhecidas",
+    "vida": "Não registrado"
+  },
+  {
+    "nome": "Josué",
+    "descricao": "Sucessor de Moisés, Josué foi um líder militar corajoso que conduziu os israelitas na conquista da Terra Prometida. Ele é mais conhecido pela queda das muralhas de Jericó e por sua famosa declaração de fé: \"Eu e a minha casa serviremos ao Senhor\".",
+    "link": "https://www.google.com/search?q=josué+na+biblia",
+    "imagem": "images/josue.jpg",
+    "nascimento": "c. 1355 a.C.",
+    "morte": "c. 1245 a.C.",
+    "vida": "110 anos"
+  },
+  {
+    "nome": "Elias",
+    "descricao": "Profeta poderoso em Israel que desafiou a adoração ao deus pagão Baal no Monte Carmelo. Realizou muitos milagres, como ressuscitar um menino e fazer fogo descer do céu. Elias não morreu, mas foi levado ao céu em um redemoinho, tornando-se um símbolo da intervenção divina.",
+    "link": "https://www.google.com/search?q=profeta+elias+na+biblia",
+    "imagem": "images/elias.jpg",
+    "nascimento": "Viveu no século 9 a.C.",
+    "morte": "Arrebatado ao céu",
+    "vida": "Não morreu"
+  },
+  {
+    "nome": "Abraão",
+    "descricao": "Conhecido como o 'Pai da Fé', Abraão foi chamado por Deus para deixar sua terra e ir para uma terra que Deus lhe mostraria. Ele é uma figura central no Judaísmo, Cristianismo e Islamismo, e sua obediência em estar disposto a sacrificar seu filho Isaque é um dos maiores exemplos de fé na Bíblia.",
+    "link": "https://www.google.com/search?q=abraão+na+biblia",
+    "imagem": "images/abraao.jpg",
+    "nascimento": "c. 1813 a.C.",
+    "morte": "c. 1638 a.C.",
+    "vida": "175 anos"
+  },
+  {
+    "nome": "Isaque",
+    "descricao": "Filho de Abraão e Sara, Isaque foi o filho da promessa, nascido na velhice de seus pais. Sua vida é marcada pelo milagre de seu nascimento e pelo episódio em que quase foi sacrificado por seu pai, um teste de fé para Abraão. Ele é um dos patriarcas de Israel e pai de Jacó e Esaú.",
+    "link": "https://www.google.com/search?q=isaque+na+biblia",
+    "imagem": "images/isaque.jpg",
+    "nascimento": "c. 1713 a.C.",
+    "morte": "c. 1533 a.C.",
+    "vida": "180 anos"
+  },
+  {
+    "nome": "Jacó",
+    "descricao": "Neto de Abraão, Jacó teve seu nome mudado para Israel após lutar com um anjo. Ele é o pai dos doze filhos que deram origem às doze tribos de Israel. Sua história é uma jornada de engano, luta e, finalmente, reconciliação e bênção divina.",
+    "link": "https://www.google.com/search?q=jacó+na+biblia",
+    "imagem": "images/jaco.jpg",
+    "nascimento": "c. 1653 a.C.",
+    "morte": "c. 1506 a.C.",
+    "vida": "147 anos"
+  },
+  {
+    "nome": "Samuel",
+    "descricao": "O último dos juízes de Israel e o primeiro dos grandes profetas. Samuel foi consagrado a Deus desde a infância e foi responsável por ungir os dois primeiros reis de Israel, Saul e Davi. Sua vida foi marcada pela obediência e por ouvir a voz de Deus.",
+    "link": "https://www.google.com/search?q=profeta+samuel+na+biblia",
+    "imagem": "images/samuel.jpg",
+    "nascimento": "c. 1105 a.C.",
+    "morte": "c. 1015 a.C.",
+    "vida": "Aprox. 90 anos"
+  },
+  {
+    "nome": "Isaías",
+    "descricao": "Um dos mais importantes profetas do Antigo Testamento, Isaías profetizou durante os reinados de quatro reis de Judá. Suas profecias são conhecidas por suas ricas imagens poéticas e por anunciarem a vinda do Messias, descrevendo seu sofrimento e glória.",
+    "link": "https://www.google.com/search?q=profeta+isaías+na+biblia",
+    "imagem": "images/isaias.jpg",
+    "nascimento": "c. 760 a.C.",
+    "morte": "c. 680 a.C.",
+    "vida": "Aprox. 80 anos"
+  },
+  {
+    "nome": "Jeremias",
+    "descricao": "Conhecido como o 'profeta chorão', Jeremias foi chamado por Deus para advertir o povo de Judá sobre o julgamento iminente por causa de sua desobediência. Apesar da grande resistência e sofrimento pessoal, ele permaneceu fiel à sua missão por mais de 40 anos.",
+    "link": "https://www.google.com/search?q=profeta+jeremias+na+biblia",
+    "imagem": "images/jeremias.jpg",
+    "nascimento": "c. 645 a.C.",
+    "morte": "c. 580 a.C.",
+    "vida": "Aprox. 65 anos"
+  },
+  {
+    "nome": "Débora",
+    "descricao": "A única mulher juíza de Israel mencionada na Bíblia, Débora foi uma profetisa e líder militar que, sob a orientação de Deus, convocou Baraque para liderar o exército israelita à vitória contra o exército cananeu. Sua história é um poderoso exemplo de liderança feminina e fé.",
+    "link": "https://www.google.com/search?q=débora+na+biblia",
+    "imagem": "images/debora.jpg",
+    "nascimento": "Viveu no século 12 a.C.",
+    "morte": "Datas desconhecidas",
+    "vida": "Não registrado"
+  },
+  {
+    "nome": "Jonas",
+    "descricao": "Profeta que recebeu a ordem de Deus para pregar o arrependimento na cidade de Nínive. Inicialmente, ele desobedeceu e fugiu, sendo engolido por um grande peixe. Após se arrepender, ele cumpriu sua missão, e a cidade de Nínive foi poupada. Sua história ensina sobre a misericórdia e o alcance universal de Deus.",
+    "link": "https://www.google.com/search?q=jonas+na+biblia",
+    "imagem": "images/jonas.jpg",
+    "nascimento": "Viveu no século 8 a.C.",
+    "morte": "Datas desconhecidas",
+    "vida": "Não registrado"
+  },
+  {
+    "nome": "João Batista",
+    "descricao": "Profeta do Novo Testamento que preparou o caminho para Jesus Cristo. Ele pregava o arrependimento e batizava as pessoas no rio Jordão. João Batista é conhecido por seu estilo de vida ascético e por sua coragem ao denunciar o pecado, tendo batizado o próprio Jesus.",
+    "link": "https://www.google.com/search?q=joão+batista+na+biblia",
+    "imagem": "images/joaobatista.jpg",
+    "nascimento": "c. 4 a.C.",
+    "morte": "c. 30 d.C.",
+    "vida": "Aprox. 34 anos"
+  },
+  {
+    "nome": "Maria",
+    "descricao": "Mãe de Jesus, uma jovem judia escolhida por Deus para uma das missões mais extraordinárias da história. Sua humildade, fé e submissão à vontade de Deus, expressas em seu cântico (o Magnificat), fazem dela um modelo de devoção e coragem para os cristãos em todo o mundo.",
+    "link": "https://www.google.com/search?q=maria+mãe+de+jesus+na+biblia",
+    "imagem": "images/maria.jpg",
+    "nascimento": "c. 18 a.C.",
+    "morte": "c. 41 d.C.",
+    "vida": "Aprox. 59 anos"
+  },
+  {
+    "nome": "Salomão",
+    "descricao": "O rei de Israel famoso por sua imensa sabedoria, riqueza inigualável e por ter construído o Primeiro Templo em Jerusalém. Sua vida, contudo, mostra a complexidade de manter a fidelidade a Deus em meio à grandeza mundana.",
+    "link": "https://www.google.com/search?q=rei+salomao+na+biblia",
+    "imagem": "images/salomao.jpg",
+    "nascimento": "c. 1000 a.C.",
+    "morte": "c. 931 a.C.",
+    "vida": "Aprox. 69 anos"
+  },
+  {
+    "nome": "Arão",
+    "descricao": "Irmão mais velho de Moisés e o primeiro Sumo Sacerdote de Israel. Arão foi o porta-voz de seu irmão perante Faraó e liderou o sacerdócio, embora tenha falhado ao permitir a criação do bezerro de ouro no Sinai.",
+    "link": "https://www.google.com/search?q=arao+na+biblia",
+    "imagem": "images/arao.jpg",
+    "nascimento": "c. 1530 a.C.",
+    "morte": "c. 1406 a.C.",
+    "vida": "Aprox. 124 anos"
+  },
+  {
+    "nome": "Neemias",
+    "descricao": "Copeiro do rei Artaxerxes I da Pérsia, que demonstrou grande paixão por seu povo e pela cidade santa. Ele liderou a reconstrução dos muros de Jerusalém em apenas 52 dias, enfrentando forte oposição e desânimo.",
+    "link": "https://www.google.com/search?q=neemias+na+biblia",
+    "imagem": "images/neemias.jpg",
+    "nascimento": "c. 480 a.C.",
+    "morte": null,
+    "vida": null
+  },
+  {
+    "nome": "Esdrás",
+    "descricao": "Sacerdote e escriba que liderou um grupo de exilados de volta a Jerusalém após o cativeiro babilônico. Ele é reverenciado por seu compromisso em ensinar a Lei de Deus ao povo e restaurar a adoração correta.",
+    "link": "https://www.google.com/search?q=esdras+na+biblia",
+    "imagem": "images/esdras.jpg",
+    "nascimento": "c. 520 a.C.",
+    "morte": "c. 440 a.C.",
+    "vida": "Aprox. 80 anos"
+  },
+  {
+    "nome": "Raabe",
+    "descricao": "Uma mulher de Jericó (classificada como meretriz) que, por fé, escondeu os espias israelitas e ajudou-os a escapar. Sua atitude resultou na salvação de toda a sua família e ela se tornou ancestral de Davi e, posteriormente, de Jesus.",
+    "link": "https://www.google.com/search?q=raabe+na+biblia",
+    "imagem": "images/raabe.jpg",
+    "nascimento": null,
+    "morte": null,
+    "vida": null
+  },
+  {
+    "nome": "Rebeca",
+    "descricao": "Esposa de Isaque, escolhida por Deus para dar continuidade à linhagem da promessa. Sua beleza e espírito trabalhador eram notáveis, mas ela teve um papel controverso ao ajudar seu filho Jacó a enganar Isaque para obter a bênção.",
+    "link": "https://www.google.com/search?q=rebeca+na+biblia",
+    "imagem": "images/rebeca.jpg",
+    "nascimento": "c. 2006 a.C.",
+    "morte": "c. 1933 a.C.",
+    "vida": "Aprox. 73 anos"
+  },
+  {
+    "nome": "Ló",
+    "descricao": "Sobrinho de Abraão que escolheu viver nas férteis planícies perto de Sodoma. Embora tenha sido salvo da destruição da cidade por intervenção divina, sua história serve de alerta sobre os perigos das más companhias e escolhas terrenas.",
+    "link": "https://www.google.com/search?q=ló+na+biblia",
+    "imagem": "images/lo.jpg",
+    "nascimento": null,
+    "morte": null,
+    "vida": null
+  },
+  {
+    "nome": "Miriam",
+    "descricao": "Profetisa, irmã mais velha de Moisés e Arão. Ela desempenhou um papel crucial ao vigiar Moisés bebê no Nilo e liderou as mulheres de Israel em cânticos após a travessia do Mar Vermelho, mas também sofreu punição por desafiar a autoridade de Moisés.",
+    "link": "https://www.google.com/search?q=miriam+na+biblia",
+    "imagem": "images/miriam.jpg",
+    "nascimento": "c. 1570 a.C.",
+    "morte": "c. 1406 a.C.",
+    "vida": "Aprox. 164 anos"
+  },
+  {
+    "nome": "Saul",
+    "descricao": "O primeiro rei de Israel, escolhido por Deus através de Samuel. Embora tenha começado com humildade e força militar, sua desobediência e ciúmes obsessivos de Davi levaram à sua queda trágica e ao fim de sua dinastia.",
+    "link": "https://www.google.com/search?q=rei+saul+na+biblia",
+    "imagem": "images/saul.jpg",
+    "nascimento": "c. 1080 a.C.",
+    "morte": "c. 1010 a.C.",
+    "vida": "Aprox. 70 anos"
+  },
+  {
+    "nome": "Mical",
+    "descricao": "Filha do rei Saul e primeira esposa de Davi. Ela demonstrou amor e lealdade a Davi ao ajudá-lo a escapar de seu pai, mas mais tarde foi punida por desprezar a maneira como Davi adorava a Deus em público.",
+    "link": "https://www.google.com/search?q=mical+na+biblia",
+    "imagem": "images/mical.jpg",
+    "nascimento": "c. 1050 a.C.",
+    "morte": null,
+    "vida": null
+  },
+  {
+    "nome": "Natã",
+    "descricao": "Profeta da corte durante o reinado de Davi. Sua coragem é notável por confrontar o rei com a parábola do homem rico e a ovelhinha, expondo o pecado de adultério e assassinato de Davi, e anunciando o juízo divino.",
+    "link": "https://www.google.com/search?q=profeta+natã+na+biblia",
+    "imagem": "images/nata.jpg",
+    "nascimento": "c. 1050 a.C.",
+    "morte": null,
+    "vida": null
+  },
+  {
+    "nome": "Acabe",
+    "descricao": "Um dos reis mais ímpios de Israel, caracterizado por sua fraqueza em seguir os caminhos de sua esposa fenícia, Jezabel, e por introduzir a adoração a Baal em larga escala. Foi um dos principais antagonistas do profeta Elias.",
+    "link": "https://www.google.com/search?q=rei+acabe+na+biblia",
+    "imagem": "images/acabe.jpg",
+    "nascimento": "c. 918 a.C.",
+    "morte": "c. 853 a.C.",
+    "vida": "Aprox. 65 anos"
+  },
+  {
+    "nome": "Jezabel",
+    "descricao": "Rainha fenícia, esposa de Acabe. Sua ferocidade e determinação em erradicar a adoração a Yahweh e impor o culto a Baal a tornaram o arquétipo da maldade e da manipulação feminina no Antigo Testamento.",
+    "link": "https://www.google.com/search?q=jezabel+na+biblia",
+    "imagem": "images/jezabel.jpg",
+    "nascimento": "c. 900 a.C.",
+    "morte": "c. 843 a.C.",
+    "vida": "Aprox. 57 anos"
+  },
+  {
+    "nome": "Naamã",
+    "descricao": "General sírio, valente e respeitado, que foi curado de lepra pelo poder de Deus, através do profeta Eliseu, após a insistência de uma jovem escrava israelita. Sua conversão demonstra a universalidade da graça de Deus.",
+    "link": "https://www.google.com/search?q=naamã+na+biblia",
+    "imagem": "images/naama.jpg",
+    "nascimento": null,
+    "morte": null,
+    "vida": null
+  },
+  {
+    "nome": "Timóteo",
+    "descricao": "Jovem discípulo e fiel colaborador de Paulo. Sua mãe (Eunice) e avó (Lóide) lhe transmitiram a fé desde a infância. Ele se tornou líder da igreja em Éfeso e recebeu duas cartas canônicas de instrução de Paulo.",
+    "link": "https://www.google.com/search?q=timóteo+na+biblia",
+    "imagem": "images/timoteo.jpg",
+    "nascimento": "c. 17 d.C.",
+    "morte": "c. 97 d.C.",
+    "vida": "Aprox. 80 anos"
+  },
+  {
+    "nome": "Tito",
+    "descricao": "Companheiro gentio de Paulo, que serviu como mediador em momentos de crise, especialmente em Corinto. Foi encarregado de organizar as igrejas na ilha de Creta e é destinatário de uma das Epístolas Pastorais.",
+    "link": "https://www.google.com/search?q=tito+na+biblia",
+    "imagem": "images/tito.jpg",
+    "nascimento": "c. 20 d.C.",
+    "morte": "c. 100 d.C.",
+    "vida": "Aprox. 80 anos"
+  },
+  {
+    "nome": "Barnabé",
+    "descricao": "Um levita de Chipre, cujo nome significa 'Filho da Consolação'. Ele é lembrado por sua generosidade em vender suas terras para ajudar a igreja e por seu papel crucial em apadrinhar Paulo após sua conversão.",
+    "link": "https://www.google.com/search?q=barnabé+na+biblia",
+    "imagem": "images/barnabe.jpg",
+    "nascimento": "c. 4 d.C.",
+    "morte": "c. 61 d.C.",
+    "vida": "Aprox. 57 anos"
+  },
+  {
+    "nome": "Lia",
+    "descricao": "Primeira esposa de Jacó, dada a ele por engano. Mesmo sentindo-se menos amada do que sua irmã Raquel, Lia encontrou consolo e propósito em ter muitos filhos, tornando-se mãe de seis das doze tribos de Israel.",
+    "link": "https://www.google.com/search?q=lia+na+biblia",
+    "imagem": "images/lia.jpg",
+    "nascimento": "c. 1920 a.C.",
+    "morte": "c. 1855 a.C.",
+    "vida": "Aprox. 65 anos"
+  },
+  {
+    "nome": "Raquel",
+    "descricao": "A esposa amada de Jacó, por quem ele trabalhou catorze anos. Sua dificuldade em conceber filhos e sua morte prematura após dar à luz Benjamim a tornaram um símbolo do sofrimento maternal em Israel.",
+    "link": "https://www.google.com/search?q=raquel+na+biblia",
+    "imagem": "images/raquel.jpg",
+    "nascimento": "c. 1920 a.C.",
+    "morte": "c. 1885 a.C.",
+    "vida": "Aprox. 35 anos"
+  },
+  {
+    "nome": "Filipe (Evangelista)",
+    "descricao": "Um dos sete diáconos escolhidos pela igreja primitiva. Ele se tornou um evangelista poderoso, pregando em Samaria e, notavelmente, compartilhando o evangelho com o eunuco etíope no deserto, um marco na expansão missionária.",
+    "link": "https://www.google.com/search?q=filipe+evangelista+na+biblia",
+    "imagem": "images/filipe.jpg",
+    "nascimento": "c. 3 d.C.",
+    "morte": "c. 80 d.C.",
+    "vida": "Aprox. 77 anos"
+  },
+  {
+    "nome": "Caim",
+    "descricao": "O primeiro filho de Adão e Eva e o primeiro assassino da história. Sua história é um triste retrato da inveja, da ira e do pecado que se manifestou na humanidade após a Queda, resultando no fratricídio de Abel.",
+    "link": "https://www.google.com/search?q=caim+na+biblia",
+    "imagem": "images/caim.jpg",
+    "nascimento": null,
+    "morte": null,
+    "vida": null
+  },
+  {
+    "nome": "Jairo",
+    "descricao": "Um dos chefes da sinagoga em Cafarnaum. Seu desespero paternal o levou a se humilhar perante Jesus, pedindo a cura de sua filha moribunda, que acabou sendo ressuscitada por Cristo, demonstrando a fé que supera a morte.",
+    "link": "https://www.google.com/search?q=jairo+na+biblia",
+    "imagem": "images/jairo.jpg",
+    "nascimento": null,
+    "morte": null,
+    "vida": null
+  },
+  {
+    "nome": "Silas",
+    "descricao": "Profeta e proeminente líder da igreja primitiva em Jerusalém. Ele acompanhou Paulo em sua segunda viagem missionária, sofrendo prisão com ele em Filipos, e mais tarde trabalhou com Pedro, sendo um elo importante entre os apóstolos.",
+    "link": "https://www.google.com/search?q=silas+na+biblia",
+    "imagem": "images/silas.jpg",
+    "nascimento": "c. 5 d.C.",
+    "morte": "c. 90 d.C.",
+    "vida": "Aprox. 85 anos"
+  },
+  {
+    "nome": "Lázaro",
+    "descricao": "Irmão de Maria e Marta, que morava em Betânia. Ele é conhecido por ter sido ressuscitado por Jesus Cristo quatro dias após sua morte, um dos milagres mais evidentes da divindade de Jesus, que levou muitos a crerem.",
+    "link": "https://www.google.com/search?q=lázaro+de+betânia+na+biblia",
+    "imagem": "images/lazaro.jpg",
+    "nascimento": "c. 1 d.C.",
+    "morte": "c. 30 d.C.",
+    "vida": "Aprox. 29 anos"
+  }
+,
+  {
+    "nome": "André",
+    "descricao": "Irmão de Simão Pedro, foi um dos primeiros apóstolos chamados por Jesus. Pescador de profissão, ele é conhecido por ter apresentado seu irmão a Jesus. A tradição diz que ele pregou em várias regiões, incluindo a Grécia, onde foi martirizado em uma cruz em forma de X (crux decussata), que hoje é conhecida como a Cruz de Santo André.",
+    "link": "https://www.google.com/search?q=andré+apóstolo+na+biblia",
+    "imagem": "images/andre.jpg",
+    "nascimento": "c. 5 d.C.",
+    "morte": "c. 60 d.C.",
+    "vida": "Aprox. 55 anos"
+  },
+  {
+    "nome": "Tiago, filho de Zebedeu",
+    "descricao": "Irmão do apóstolo João e parte do círculo íntimo de Jesus. Testemunhou eventos como a Transfiguração e a agonia no Getsêmani. Foi o primeiro apóstolo a ser martirizado, sendo morto à espada em Jerusalém por ordem do rei Herodes Agripa I, conforme relatado no livro de Atos.",
+    "link": "https://www.google.com/search?q=tiago+filho+de+zebedeu+na+biblia",
+    "imagem": "images/tiago_zebedeu.jpg",
+    "nascimento": "c. 3 d.C.",
+    "morte": "44 d.C.",
+    "vida": "Aprox. 41 anos"
+  },
+  {
+    "nome": "João",
+    "descricao": "Irmão de Tiago, conhecido como 'o discípulo a quem Jesus amava'. Autor do Evangelho de João, de três epístolas e do livro do Apocalipse. Segundo a tradição, ele foi exilado na ilha de Patmos. É o único dos doze apóstolos que se acredita ter morrido de velhice, em Éfeso, e não como mártir.",
+    "link": "https://www.google.com/search?q=joão+apóstolo+na+biblia",
+    "imagem": "images/joao.jpg",
+    "nascimento": "c. 6 d.C.",
+    "morte": "c. 100 d.C.",
+    "vida": "Aprox. 94 anos"
+  },
+  {
+    "nome": "Filipe (Apóstolo)",
+    "descricao": "Originário de Betsaida, como Pedro e André. Ele é conhecido por seu diálogo com Jesus sobre como alimentar a multidão e por levar Natanael a Cristo. A tradição relata que ele pregou na Frígia (atual Turquia) e foi martirizado em Hierápolis, sendo crucificado de cabeça para baixo.",
+    "link": "https://www.google.com/search?q=filipe+apóstolo+na+biblia",
+    "imagem": "images/filipe_apostolo.jpg",
+    "nascimento": "c. 5 d.C.",
+    "morte": "c. 80 d.C.",
+    "vida": "Aprox. 75 anos"
+  },
+  {
+    "nome": "Bartolomeu (Natanael)",
+    "descricao": "Frequentemente identificado como Natanael, foi apresentado a Jesus por Filipe. A tradição sugere que ele pregou na Índia e na Armênia. Seu martírio é um dos mais brutais relatados: acredita-se que ele tenha sido esfolado vivo e depois decapitado na Armênia.",
+    "link": "https://www.google.com/search?q=bartolomeu+natanael+na+biblia",
+    "imagem": "images/bartolomeu.jpg",
+    "nascimento": "c. 5 d.C.",
+    "morte": "c. 70 d.C.",
+    "vida": "Aprox. 65 anos"
+  },
+  {
+    "nome": "Tomé",
+    "descricao": "Conhecido como 'Tomé, o Dídimo', ficou famoso por sua incredulidade inicial na ressurreição de Jesus. Sua dúvida se transformou em uma poderosa declaração de fé: 'Senhor meu e Deus meu!'. A tradição diz que ele viajou para o leste, chegando até a Índia, onde foi martirizado, sendo morto por lanças.",
+    "link": "https://www.google.com/search?q=tomé+apóstolo+na+biblia",
+    "imagem": "images/tome.jpg",
+    "nascimento": "c. 1 d.C.",
+    "morte": "c. 72 d.C.",
+    "vida": "Aprox. 71 anos"
+  },
+  {
+    "nome": "Mateus",
+    "descricao": "Também chamado de Levi, era um coletor de impostos antes de ser chamado por Jesus. É tradicionalmente considerado o autor do Evangelho de Mateus. Relatos sobre sua morte variam, mas uma forte tradição sustenta que ele foi martirizado na Etiópia, sendo morto à espada.",
+    "link": "https://www.google.com/search?q=mateus+apóstolo+na+biblia",
+    "imagem": "images/mateus.jpg",
+    "nascimento": "c. 5 d.C.",
+    "morte": "c. 74 d.C.",
+    "vida": "Aprox. 69 anos"
+  },
+  {
+    "nome": "Tiago, filho de Alfeu",
+    "descricao": "Também conhecido como 'Tiago, o Menor', é um dos apóstolos sobre quem menos se sabe. A tradição o associa a pregações na Síria e na Pérsia. Relatos sobre sua morte sugerem que ele foi crucificado na Pérsia ou apedrejado até a morte em Jerusalém.",
+    "link": "https://www.google.com/search?q=tiago+filho+de+alfeu+na+biblia",
+    "imagem": "images/tiago_alfeu.jpg",
+    "nascimento": "c. 4 d.C.",
+    "morte": "c. 62 d.C.",
+    "vida": "Aprox. 58 anos"
+  },
+  {
+    "nome": "Judas Tadeu",
+    "descricao": "Também chamado de 'Judas, filho de Tiago' (não o Iscariotes), é tradicionalmente considerado o autor da Epístola de Judas. A tradição diz que ele pregou na Mesopotâmia e na Pérsia, onde teria sido martirizado junto com Simão, o Zelote, sendo morto a machadadas.",
+    "link": "https://www.google.com/search?q=judas+tadeu+na+biblia",
+    "imagem": "images/judas_tadeu.jpg",
+    "nascimento": "c. 1 d.C.",
+    "morte": "c. 65 d.C.",
+    "vida": "Aprox. 64 anos"
+  },
+  {
+    "nome": "Simão, o Zelote",
+    "descricao": "Chamado de 'o Zelote' ou 'o Cananeu' para distingui-lo de Simão Pedro. O apelido sugere que ele poderia ter pertencido a um grupo político judaico. A tradição ocidental afirma que ele foi martirizado na Pérsia junto com Judas Tadeu, sendo serrado ao meio.",
+    "link": "https://www.google.com/search?q=simão+o+zelote+na+biblia",
+    "imagem": "images/simao_zelote.jpg",
+    "nascimento": "c. 1 d.C.",
+    "morte": "c. 70 d.C.",
+    "vida": "Aprox. 69 anos"
+  },
+  {
+    "nome": "Judas Iscariotes",
+    "descricao": "O apóstolo que traiu Jesus, entregando-o às autoridades por trinta moedas de prata. Ele era o tesoureiro do grupo. Após a traição, consumido pelo remorso, ele devolveu o dinheiro e se enforcou. Seu nome se tornou sinônimo de traição.",
+    "link": "https://www.google.com/search?q=judas+iscariotes+na+biblia",
+    "imagem": "images/judas_iscariotes.jpg",
+    "nascimento": "c. 1 a.C.",
+    "morte": "c. 30 d.C.",
+    "vida": "Aprox. 31 anos"
+  },
+  {
+    "nome": "Matias",
+    "descricao": "O apóstolo escolhido para substituir Judas Iscariotes. Ele era um seguidor de Jesus desde o batismo de João até a ascensão. As tradições sobre sua morte variam, com algumas dizendo que ele foi apedrejado e decapitado em Jerusalém, e outras que ele morreu de velhice.",
+    "link": "https://www.google.com/search?q=matias+apóstolo+na+biblia",
+    "imagem": "images/matias.jpg",
+    "nascimento": "c. 1 d.C.",
+    "morte": "c. 80 d.C.",
+    "vida": "Aprox. 79 anos"
+  }
+]
